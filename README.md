@@ -14,6 +14,8 @@
     `https://github.com/Adies-29/UTS-Adies-Ardiansyah-24090071`
 
 * **Link GitHub Pages (Aplikasi Online):**
+     `https://adies-29.github.io/UTS-Adies-Ardiansyah-24090071/`
+
     
 
 ---
